@@ -40,10 +40,10 @@
                 "acepta-el-reto",
                 "codejam"
             ],
-            "stars": 583,
-            "forks": 188,
+            "stars": 582,
+            "forks": 187,
             "created_at": "2018-01-15T20:00:56Z",
-            "updated_at": "2026-11-28T08:26:05Z",
+            "updated_at": "2026-12-04T14:38:50Z",
             "pushed_at": "2025-05-07T07:36:27Z",
             "is_archived": false,
             "latest_release_at": null,
@@ -73,6 +73,6 @@
     ],
     "stop_reason": "star_floor",
     "pages_fetched": 1,
-    "creation_date": "2026-12-03T02:10:26.361201Z",
-    "update_date": "2026-12-03T02:10:26.361206Z"
+    "creation_date": "2026-12-17T10:07:59.896621Z",
+    "update_date": "2026-12-17T10:07:59.896625Z"
 }

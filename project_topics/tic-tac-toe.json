@@ -33,10 +33,10 @@
                 "tic-tac-toe",
                 "tower-defense"
             ],
-            "stars": 893,
+            "stars": 892,
             "forks": 339,
             "created_at": "2015-12-29T11:24:49Z",
-            "updated_at": "2026-12-05T08:39:32Z",
+            "updated_at": "2026-12-23T00:29:17Z",
             "pushed_at": "2026-06-30T04:36:21Z",
             "is_archived": false,
             "latest_release_at": "2020-11-26T11:00:17Z",
@@ -66,6 +66,6 @@
     ],
     "stop_reason": "star_floor",
     "pages_fetched": 1,
-    "creation_date": "2026-12-08T14:22:20.881781Z",
-    "update_date": "2026-12-08T14:22:20.881786Z"
+    "creation_date": "2026-12-23T09:55:57.712567Z",
+    "update_date": "2026-12-23T09:55:57.712571Z"
 }

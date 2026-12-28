@@ -25,10 +25,10 @@
                 "algorithm-competitions",
                 "algorithm-library"
             ],
-            "stars": 1091,
-            "forks": 423,
+            "stars": 1092,
+            "forks": 422,
             "created_at": "2019-05-25T05:45:33Z",
-            "updated_at": "2026-12-14T06:52:20Z",
+            "updated_at": "2026-12-16T16:25:48Z",
             "pushed_at": "2025-01-02T21:05:50Z",
             "is_archived": false,
             "latest_release_at": null,
@@ -58,6 +58,6 @@
     ],
     "stop_reason": "star_floor",
     "pages_fetched": 1,
-    "creation_date": "2026-12-15T22:59:58.511300Z",
-    "update_date": "2026-12-15T22:59:58.511304Z"
+    "creation_date": "2026-12-28T11:30:03.210366Z",
+    "update_date": "2026-12-28T11:30:03.210371Z"
 }

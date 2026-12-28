@@ -7,7 +7,7 @@
             "description": "算法竞赛模板库 by 灵茶山艾府 💭💡🎈",
             "language": "Go",
             "language_bytes": {
-                "Go": 10230635,
+                "Go": 10284136,
                 "JavaScript": 12931
             },
             "topics": [
@@ -28,11 +28,11 @@
                 "data-structure",
                 "data-structures"
             ],
-            "stars": 8838,
+            "stars": 8846,
             "forks": 826,
             "created_at": "2019-09-23T05:08:01Z",
-            "updated_at": "2026-12-14T08:50:59Z",
-            "pushed_at": "2026-12-14T12:02:36Z",
+            "updated_at": "2026-12-28T10:10:36Z",
+            "pushed_at": "2026-12-27T07:27:27Z",
             "is_archived": false,
             "latest_release_at": "2021-12-27T09:02:56Z",
             "open_pr_count": 1,
@@ -42,7 +42,7 @@
             "watchers_count": 71,
             "default_branch": "master",
             "license_spdx_id": "MIT",
-            "last_commit_at": "2026-12-14T12:01:27Z",
+            "last_commit_at": "2026-12-27T07:26:54Z",
             "releases_count": null,
             "commits_last_90_days": null,
             "merged_prs_last_90_days": null,
@@ -241,10 +241,10 @@
                 "codeforces-solutions",
                 "sde-project"
             ],
-            "stars": 542,
+            "stars": 548,
             "forks": 18,
             "created_at": "2025-01-26T14:46:54Z",
-            "updated_at": "2026-12-12T17:07:40Z",
+            "updated_at": "2026-12-27T14:24:44Z",
             "pushed_at": "2026-04-06T12:59:10Z",
             "is_archived": false,
             "latest_release_at": "2026-03-29T15:30:20Z",
@@ -274,6 +274,6 @@
     ],
     "stop_reason": "star_floor",
     "pages_fetched": 1,
-    "creation_date": "2026-12-14T19:09:49.097060Z",
-    "update_date": "2026-12-14T19:09:49.097065Z"
+    "creation_date": "2026-12-28T11:24:05.226547Z",
+    "update_date": "2026-12-28T11:24:05.226551Z"
 }

@@ -7,8 +7,8 @@
             "description": "Elixir Authentication",
             "language": "Elixir",
             "language_bytes": {
-                "Elixir": 301136,
-                "Makefile": 265
+                "Elixir": 411147,
+                "JavaScript": 67
             },
             "topics": [
                 "elixir",
@@ -20,20 +20,20 @@
                 "guardian"
             ],
             "stars": 3518,
-            "forks": 388,
+            "forks": 387,
             "created_at": "2015-06-16T19:53:40Z",
             "updated_at": "2026-12-16T12:01:57Z",
-            "pushed_at": "2026-08-18T14:11:33Z",
+            "pushed_at": "2026-12-29T19:49:09Z",
             "is_archived": false,
-            "latest_release_at": "2026-08-17T07:31:51Z",
-            "open_pr_count": 0,
+            "latest_release_at": "2026-12-29T02:44:35Z",
+            "open_pr_count": 1,
             "open_prs_older_than_90_days": null,
             "has_external_prs": null,
             "external_commit_ratio": null,
             "watchers_count": 48,
-            "default_branch": "master",
+            "default_branch": "main",
             "license_spdx_id": "MIT",
-            "last_commit_at": "2026-08-18T14:11:32Z",
+            "last_commit_at": "2026-12-29T02:44:05Z",
             "releases_count": null,
             "commits_last_90_days": null,
             "merged_prs_last_90_days": null,
@@ -42,9 +42,9 @@
             "median_pr_merge_days": null,
             "median_pr_first_response_days": null,
             "has_issues_enabled": true,
-            "open_issues_count": 0,
+            "open_issues_count": 3,
             "open_good_first_issue_count": 0,
-            "has_contributing_guide": false,
+            "has_contributing_guide": true,
             "has_pr_template": null,
             "has_code_of_conduct": null,
             "contributor_concentration": null
@@ -84,7 +84,7 @@
             "stars": 613,
             "forks": 61,
             "created_at": "2020-05-14T12:15:56Z",
-            "updated_at": "2026-12-06T22:15:00Z",
+            "updated_at": "2026-12-24T09:51:50Z",
             "pushed_at": "2024-07-25T18:04:35Z",
             "is_archived": false,
             "latest_release_at": "2024-07-25T18:04:35Z",
@@ -162,6 +162,6 @@
     ],
     "stop_reason": "star_floor",
     "pages_fetched": 1,
-    "creation_date": "2026-12-16T14:23:54.902858Z",
-    "update_date": "2026-12-16T14:23:54.902861Z"
+    "creation_date": "2026-12-30T10:42:38.081931Z",
+    "update_date": "2026-12-30T10:42:38.081940Z"
 }

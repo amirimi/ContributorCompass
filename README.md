@@ -95,6 +95,10 @@ The rewrite is validation-first. Please read [CONTRIBUTING.md](CONTRIBUTING.md) 
 before implementing a broad feature. The first milestone is proving project evaluation quality—not
 maximizing repositories indexed or commands shipped.
 
+## Author
+
+Contribution Compass is made by [Amir Karimi](https://amirkarimi.org).
+
 ## License and attribution
 
 MIT—see [LICENSE](LICENSE). Some retained GitHub and dependency-discovery patterns originated in or

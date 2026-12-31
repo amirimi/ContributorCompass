@@ -19,14 +19,14 @@
                 "atcoder",
                 "icpc"
             ],
-            "stars": 1357,
-            "forks": 225,
+            "stars": 1366,
+            "forks": 228,
             "created_at": "2017-12-10T21:47:31Z",
-            "updated_at": "2026-12-16T17:14:04Z",
+            "updated_at": "2026-12-30T07:03:36Z",
             "pushed_at": "2026-12-09T18:45:04Z",
             "is_archived": false,
             "latest_release_at": "2026-06-29T00:50:27Z",
-            "open_pr_count": 58,
+            "open_pr_count": 61,
             "open_prs_older_than_90_days": null,
             "has_external_prs": null,
             "external_commit_ratio": null,
@@ -42,7 +42,7 @@
             "median_pr_merge_days": null,
             "median_pr_first_response_days": null,
             "has_issues_enabled": true,
-            "open_issues_count": 56,
+            "open_issues_count": 58,
             "open_good_first_issue_count": 0,
             "has_contributing_guide": false,
             "has_pr_template": null,
@@ -122,6 +122,6 @@
     ],
     "stop_reason": "star_floor",
     "pages_fetched": 1,
-    "creation_date": "2026-12-17T10:07:51.623415Z",
-    "update_date": "2026-12-17T10:07:51.623420Z"
+    "creation_date": "2026-12-31T10:49:42.225153Z",
+    "update_date": "2026-12-31T10:49:42.225158Z"
 }
